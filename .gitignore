@@ -1,6 +1,7 @@
 # Derlenmiş/Paketlenmiş Çıktılar
 dist/
 .vite/
+.agent/
 
 # Node.js Bağımlılıkları
 node_modules/
