@@ -1,0 +1,19 @@
+{% extends "src/html/layout/layout.njk" %}
+{% from "src/html/ui/headline.njk" import headline %}
+
+{% block content %}
+<section>
+    <div class="container text-center my-20">
+        {{ headline(pageTitle, {extraClass:"text-center my-20"}) }}
+
+        <div class="flex">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus animi consequuntur similique ab
+                doloremque et omnis nostrum amet temporibus! Placeat ut sint impedit officiis distinctio atque excepturi
+                in rerum sequi.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et eum qui repellendus ipsa eligendi nostrum
+                nobis cum fugiat iusto, adipisci dolorem beatae, minus odio expedita quis, labore impedit sunt debitis.
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}

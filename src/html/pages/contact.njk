@@ -1,0 +1,26 @@
+{% extends "src/html/layout/layout.njk" %}
+{% from "src/html/ui/headline.njk" import headline %}
+
+{% block content %}
+<link rel="stylesheet" href="src/styles/standalone-example.css">
+<section>
+	<div class="container py-5 max-w-[{{ siteWidth }}] m-auto">
+		{{ headline(pageTitle, {extraClass:"text-center"}) }}
+		<form action="">
+			<div>
+				<label>Name</label>
+				<input type="text">
+			</div>
+			<div>
+				<label>Surname</label>
+				<input type="text">
+			</div>
+			<div>
+				<button type="submit">Yallah</button>
+			</div>
+		</form>
+	</div>
+</section>
+
+<script src="/src/scripts/standalone-example.js"></script>
+{% endblock %}

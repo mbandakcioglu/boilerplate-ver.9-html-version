@@ -1,0 +1,7 @@
+{% macro headline(text, options = {}) %}
+    {% set extraClass = options.extraClass | default("") %}
+    {% set tag = options.tag | default("h2") %}
+    {% set baseClass = "my-5 text-blue text-4xl font-bold" %}
+    
+    <{{ tag }} class="{{ baseClass }} {{ extraClass }}">{{ text }}</{{ tag }}>
+{% endmacro %}

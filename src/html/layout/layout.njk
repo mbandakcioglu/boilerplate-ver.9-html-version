@@ -1,0 +1,16 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+    {% include "src/html/includes/head.njk" %}
+</head>
+<body class="theme-light flex flex-col h-screen">
+    {% include "src/html/includes/header.njk" %}
+
+    <main class="main m-auto solutions w-full flex-grow">
+        {% block content %}{% endblock %}
+    </main>
+    
+    {% include "src/html/includes/footer.njk" %}
+</body>
+</html>

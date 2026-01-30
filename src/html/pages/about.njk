@@ -1,0 +1,14 @@
+{% extends "src/html/layout/layout.njk" %}
+{% from "src/html/ui/headline.njk" import headline %}
+
+{% block content %}
+<section>
+	<div class="container text-center">
+		{{ headline(pageTitle, {extraClass:"text-center"}) }}
+		<div>
+			<img class="inline-block size-1/2" src="/src/images/1000_F_797828697_g7uQt2DKyTXSc37Tx6txU5GT402EnKv4.jpg"
+				alt="robot">
+		</div>
+	</div>
+</section>
+{% endblock %}
